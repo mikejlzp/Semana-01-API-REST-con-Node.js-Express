@@ -43,6 +43,17 @@ curl http://localhost:3000/api/users
 
 ## Stack
 
-- Node.js
-- Express.js
-- TypeScript
+- Node.js v22
+- Express.js v4.18
+- TypeScript v5.x
+
+## Estructura
+
+```
+src/
+├── routes/          # Definición de rutas
+├── controllers/     # Lógica de negocio
+├── middlewares/     # Middlewares personalizados
+├── models/          # Modelos de datos
+└── app.ts          # Configuración de Express
+```
